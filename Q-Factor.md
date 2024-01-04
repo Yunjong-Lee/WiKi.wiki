@@ -5,6 +5,6 @@
   ![](https://vru.vibrationresearch.com/wp-content/uploads/2018/08/bandwidth-2.png)
     + 공진점을 $f_0$라 할때, 3dB 아래 값은 power가 50% 떨어지는 위치를 의미하며, 이 때 대역폭은 $f_2 -f_1$ 임
     + $Q_{factor} = \frac{Resonant Frequency}{3dB Bandwidth} $
-    + &emsp; &emsp; &emsp; $ = \frac{f_0 [Hz]}{f_2 - f_1 [Hz]}$
+    + &emsp; &emsp; &emsp; $= \frac{f_0 [Hz]}{f_2 - f_1 [Hz]}$
 
 
