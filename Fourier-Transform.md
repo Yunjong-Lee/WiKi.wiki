@@ -1,4 +1,4 @@
-# [Fourier Transform의 정의](https://blog.naver.com/lagrange0115/221029323023)|작성자 [엠에스리](https://blog.naver.com/lagrange0115)
+# [Fourier Transform의 정의](https://blog.naver.com/lagrange0115/221029323023)
   - 시간이나 공간에서 샘플링된 신호를 시간 주파수 또는 공간 주파수에서 샘플링된 동일한 신호로 변환하는 데 사용되는 수학 공식
   - 신호 처리에서 푸리에 변환은 신호의 주파수 성분(신호의 중요 특성)을 나타낼 수 있다.
   - n개의 균일하게 sampling된 점을 갖는 백터 x에 대해  
