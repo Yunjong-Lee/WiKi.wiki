@@ -9,6 +9,7 @@ index
 [impulse Response](https://github.com/Yunjong-Lee/Yunjong-Lee/wiki/impulse-Response)  
 [Fourier Transform](https://github.com/Yunjong-Lee/Yunjong-Lee/wiki/Fourier-Transform)  
 [Convolution](https://github.com/Yunjong-Lee/Yunjong-Lee/wiki/Convolution)  
+[Undersampling, Oversampling](https://github.com/Yunjong-Lee/Yunjong-Lee/wiki/Undersampling,-Oversampling)
 
 
 
