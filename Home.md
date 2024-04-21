@@ -10,6 +10,7 @@ index
 [Fourier Transform](https://github.com/Yunjong-Lee/Yunjong-Lee/wiki/Fourier-Transform)  
 [Convolution](https://github.com/Yunjong-Lee/Yunjong-Lee/wiki/Convolution)  
 [Undersampling, Oversampling](https://github.com/Yunjong-Lee/Yunjong-Lee/wiki/Undersampling,-Oversampling)
+[과대적합, 과소적합](https://github.com/Yunjong-Lee/Yunjong-Lee/wiki/)
 
 
 
