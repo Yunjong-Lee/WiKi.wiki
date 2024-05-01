@@ -1,8 +1,9 @@
-Time Domain → Frequency Domain 변환시, 원래의 신호에는 포함되어 있지 않은 주파수 성분이 관측되는 현상을 말한다.
+## A. 쩡의
+- Time Domain → Frequency Domain 변환시, 원래의 신호에는 포함되어 있지 않은 주파수 성분이 관측되는 현상.
 원래의 주파수 성분의 에너지가 완전히 관측되지 않는 문제가 있다.
 
 
-## A. 정의  
+## B. 설명  
 - 실제 진동데이터는 연속적으로 나타나는 무한 신호이나, 디지털 장치로 얻을 수 있는 데이터는 전체 데이터 중 측정을 시도한 시간동안만 수집된 유한 신호이다. 그래서 데이터를 측정하지 못한 측정 전과 후 시간 동안 발생한 신호는 추정을 통해 얻는다.  
 
 ![유한신호](https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F5bef96bf-d2d3-4a84-a113-71e04048b6b6%2FUntitled.png&blockId=cb223b99-8aae-496b-948e-ac853040e28d)  
@@ -15,8 +16,8 @@ Time Domain → Frequency Domain 변환시, 원래의 신호에는 포함되어 
 > 1초 측정 case : Freq. Domain은 19Hz~24Hz까지 퍼짐 현상 았음  
 > 4초 측정 case : Freq. Domain은 거의 정확함  
 
-## 2. 원인  
-### 2.1. 측정 시간  
+## C. 원인  
+### C.1. 측정 시간  
 - Time domain을 Fourier 급수를 이용하여 Transform 할 때,  
 주파수의 시간적분의 범위는 $- \infty \sim \infty$이다.  
 
