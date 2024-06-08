@@ -34,4 +34,4 @@
 ![신호처리 과정](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIx3ZgGoK-1gybaYmBh92BiXnNg_eKiAJkNQ&s)
 
 
-[참고](https://blog.naver.com/haran3056/222365435196)
+[Analog 에서 Digital로의 신호 변환과 관련된 참고 내용 정리 블로그](https://blog.naver.com/haran3056/222365435196)  
