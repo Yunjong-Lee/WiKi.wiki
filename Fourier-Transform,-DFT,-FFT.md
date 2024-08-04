@@ -1,7 +1,17 @@
+# 
+## 1. domain
+### - Time Domain
+### - Frequency Domain
+## 2. Fourier Transform 
+### - DFT
+### - FFT
+
+---
+
 # Domain
 - 관점에 따라 분석내용과 방식이 달라지는데, 공학에서는 2가지 관점(시간과 주파수)에서 주로 분석이 이루어짐
 
-# Time Domain (시간 영역)
+## Time Domain (시간 영역)
 - 시간의 관점에서 해석, X축을 시간, Y축을 신호로 시간에 따른 신호 크기의 변화를 나타낸다  
   + 아래 그림의 Clock Wave form을 보면서 우리는 Clock의 주기, Rise time 등의 다양한 정보 확인 가능.
   + 2차적으로는 clock의 frequency 계산 가능
@@ -9,7 +19,7 @@
 <img src='https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcDga28%2FbtrNeHkF9Ss%2FJczmwwWSp3kcWKamu5tRa1%2Fimg.png'>
 
 
-# Frequency Domain (주파수 영역)
+## Frequency Domain (주파수 영역)
 - 주파수(주기적인 현상이 단위시간 동안 몇 번 일어났는지를 뜻하는 용어로, 1초당 발생하는 반복의 수, 단위는 $[Hz]$) 관점에서 해석(Signal/Power를 분석하는 것에 유용하여 사용)  
 ※  여기서 중요한 점은, 모든 주파수는 Sine Wave(사인 함수)를 통해서 나타낼 수 있다.  
 &emsp; 이 Sine 함수는 4가지 특성을 가지고 있으므로, 주파수를 표현하고 해석할 수 있음)  
