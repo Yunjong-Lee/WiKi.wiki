@@ -3,7 +3,8 @@
 &emsp; &emsp; - Time Domain  
 &emsp; &emsp; - Frequency Domain  
 &emsp; 2. Fourier Transform   
-&emsp; &emsp; - DFT  
+&emsp; &emsp; - Fourier Transform  
+&emsp; &emsp; - DFT 
 &emsp; &emsp; - FFT  
 
 ---
