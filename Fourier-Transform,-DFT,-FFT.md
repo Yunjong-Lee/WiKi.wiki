@@ -1,10 +1,10 @@
 # Index  
-&emsp; ## 1. Domain  
-&emsp; &emsp; ### - Time Domain  
-&emsp; &emsp; ### - Frequency Domain  
-&emsp; ## 2. Fourier Transform   
-&emsp; &emsp; ### - DFT  
-&emsp; &emsp; ### - FFT  
+&emsp; 1. Domain  
+&emsp; &emsp; - Time Domain  
+&emsp; &emsp; - Frequency Domain  
+&emsp; 2. Fourier Transform   
+&emsp; &emsp; - DFT  
+&emsp; &emsp; - FFT  
 
 ---
 
