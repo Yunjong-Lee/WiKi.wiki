@@ -1,6 +1,7 @@
 # CPU, GPU, Clock
 - CPU와 GPU는 모두 연산기와 메모리를 가지고 있다. 
-- 연산기를 코어(Core)라고 하며, 연산 결과를 중간에 메모리에 저장하게 되는데, 이때 메모리를 캐시(casch)라고 한다.
+- 연산기를 코어(Core)라고 하며, 연산 결과를 중간에 메모리에 저장하게 되는데, 이때 메모리를 캐시(casch)라고 한다.  
+
   <img src="https://developer-blogs.nvidia.com/wp-content/uploads/2020/04/image3-2.png">
 
 ## CPU (Central Processing Unit)
