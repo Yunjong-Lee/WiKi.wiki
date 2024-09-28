@@ -5,6 +5,8 @@
   <img src="https://developer-blogs.nvidia.com/wp-content/uploads/2020/04/image3-2.png">
 
 ## CPU (Central Processing Unit)
+&emsp; [CPU 동작원리 참고](https://www.youtube.com/watch?v=Fg00LN30Ezg)  
+
 - 사용자의 일반적인 또는 불특정한 입력에 대한 처리를 위해 컨트롤러와 대용량 캐시 메모리를 활용하는 연산 장치
 - 직렬 구조(순차 처리)를 이용하여 복잡한 연산 수행 
 - 주요 기능 : 일반적인 계산, 시스템 작업, 사용자 인터페이스 등 다양한 작업을 처리
@@ -16,6 +18,8 @@
   + 스레드(Thread) : 하나의 CPU 코어에서 동시에 여러 작업을 처리할 수 있는 스레드 지원
 
 ## GPU (Graphic Processing Unit)
+&emsp; [GPU 동작원리 참고](https://www.youtube.com/watch?v=ZdITviTD3VM)  
+
 - 그래픽 연산을 빠르게 처리하기 위한 연산 장치
 - 병렬 구조를 이용하여 단순 데이터를 동시 처리가 가능
 - 주요 기능 : 초기에는 그래픽 작업, 현재는 고성능 병렬 처리
