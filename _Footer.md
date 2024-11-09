@@ -10,3 +10,4 @@ Acoustic
 [델타함수.md](https://github.com/Yunjong-Lee/WiKi/wiki/%EB%8D%B8%ED%83%80%ED%95%A8%EC%88%98.md)  
 [디더링](https://github.com/Yunjong-Lee/WiKi/wiki/%EB%94%94%EB%8D%94%EB%A7%81)  
 [버퍼, Latency](https://github.com/Yunjong-Lee/WiKi/wiki/%EB%B2%84%ED%8D%BC,-Latency)  
+[공분산](https://github.com/Yunjong-Lee/WiKi/wiki/%EA%B3%B5%EB%B6%84%EC%82%B0)  
